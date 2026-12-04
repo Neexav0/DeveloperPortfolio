@@ -1,0 +1,65 @@
+===== ls -la ~ =====
+total 180
+drwxr-x--- 26 neexav neexav  4096 Dec  4 19:26 .
+drwxr-xr-x  3 root   root    4096 Oct 30 20:16 ..
+-rw-------  1 neexav neexav  8533 Dec  4 12:50 .bash_history
+-rw-r--r--  1 neexav neexav   220 Feb 13  2026 .bash_logout
+-rw-r--r--  1 neexav neexav  3771 Feb 13  2026 .bashrc
+drwxrwxr-x 27 neexav neexav  4096 Dec  4 19:42 .cache
+drwxrwxr-x 17 neexav neexav  4096 Dec  4 19:47 .config
+drwx------  6 neexav neexav  4096 Nov  2 22:19 .copilot
+drwxrwxr-x  3 neexav neexav  4096 Nov  1 17:32 .dotnet
+-rw-r--r--  1 neexav neexav 33002 Apr 18  2026 .face
+lrwxrwxrwx  1 neexav neexav     5 Apr 18  2026 .face.icon -> .face
+-rw-rw-r--  1 neexav neexav   246 Dec  4 19:20 .gitconfig
+-rw-rw-r--  1 neexav neexav   353 Dec  4 18:51 .gtkrc-2.0
+drwxrwxr-x  4 neexav neexav  4096 Nov  3 20:33 .icons
+drwxrwxr-x  4 neexav neexav  4096 Oct 30 20:41 .local
+drwx------  3 neexav neexav  4096 Oct 30 23:32 .pki
+-rw-r--r--  1 neexav neexav   807 Feb 13  2026 .profile
+drwxrwxr-x  3 neexav neexav  4096 Oct 31 01:42 .steam
+lrwxrwxrwx  1 neexav neexav    29 Oct 30 23:31 .steampid -> /home/neexav/.steam/steam.pid
+drwxrwxr-x  3 neexav neexav  4096 Oct 30 20:41 .var
+-rw-r--r--  1 neexav neexav   555 Apr 18  2026 .vimrc
+drwxrwxr-x  4 neexav neexav  4096 Nov  1 17:26 .vscode
+drwxrwxr-x  3 neexav neexav  4096 Nov  1 17:26 .vscode-shared
+-rw-rw-r--  1 neexav neexav   177 Nov  1 17:25 .wget-hsts
+drwxr-xr-x  2 neexav neexav  4096 Dec  4 18:52 Desktop
+drwxrwxr-x  8 neexav neexav  4096 Dec  4 19:26 DeveloperPortfolio
+drwxr-xr-x  3 neexav neexav  4096 Nov  2 22:18 Documents
+drwxr-xr-x 10 neexav neexav  4096 Dec  4 19:18 Downloads
+drwxr-xr-x  2 neexav neexav  4096 Oct 30 20:41 Music
+drwxr-xr-x  3 neexav neexav  4096 Oct 31 00:35 Pictures
+drwxr-xr-x  2 neexav neexav  4096 Oct 30 20:41 Public
+drwxr-xr-x  2 neexav neexav  4096 Oct 30 20:41 Templates
+drwxr-xr-x  3 neexav neexav  4096 Dec  4 19:32 Videos
+drwxrwxr-x  2 neexav neexav  4096 Oct 31 01:24 cse103_backups
+drwxrwxr-x  3 neexav neexav  4096 Oct 31 00:33 cse103_lab
+drwxrwxr-x  4 neexav neexav  4096 Nov  1 09:29 sekiro_grub_theme
+drwx------  3 neexav neexav  4096 Oct 30 22:36 snap
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0  25788 16528 ?        Ss   18:50   0:01 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    18:50   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    18:50   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   18:50   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   18:50   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   18:50   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   18:50   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   18:50   0:00 [kworker/R-netns]
+root          10  0.0  0.0      0     0 ?        I<   18:50   0:00 [kworker/0:0H-kblockd]
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           2.4G  2.6M  2.4G   1% /run
+/dev/nvme0n1p5   96G   18G   74G  20% /
+tmpfs            12G     0   12G   0% /dev/shm
+efivarfs        192K  178K  9.4K  96% /sys/firmware/efi/efivars
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/nvme0n1p1  508M   89M  420M  18% /boot/efi
+tmpfs            12G   19M   12G   1% /tmp
+tmpfs           2.4G   76K  2.4G   1% /run/user/1000
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:            23Gi       3.3Gi        17Gi       733Mi       3.3Gi        19Gi
+Swap:          511Mi          0B       511Mi
