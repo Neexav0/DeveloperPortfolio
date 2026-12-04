@@ -1,0 +1,22 @@
+==================================================
+ System Report | Neerav Manav | Roll No: 2601730009
+ Date: Friday 04 December 2026 07:53:18 PM IST
+==================================================
+
+--- CPU ---
+Model        : Intel(R) Core(TM) i7-14650HX
+Cores/socket : 16
+Logical CPUs : 24
+
+--- Memory ---
+Total        : 23Gi
+Used         : 3.3Gi
+
+--- Top 3 Processes by CPU ---
+%CPU   PID   COMMAND
+ 3.6    2168 kwin_wayland
+ 3.2    3648 brave
+ 3.0    3726 brave
+
+==================================================
+Report generated successfully.
